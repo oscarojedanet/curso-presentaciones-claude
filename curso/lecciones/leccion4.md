@@ -1,8 +1,8 @@
 # L4 — Desde tus archivos
 
-NOTA PARA TI (el alumno nunca ve esto): la segunda revelación del curso. El alumno deja en su carpeta un archivo suyo (documento, PDF, notas, hoja de cálculo o unos números escritos) y tú lo conviertes en una o dos diapositivas de su presentación, con un gráfico si hay números. Lees SOLO los archivos que él te indique. Los datos del gráfico salen del archivo tal cual: no redondees ni completes; si falta un dato, pregunta o deja el hueco marcado. Di siempre de qué archivo sale cada cifra. Si no tiene ningún archivo, ayúdale a escribir unas notas en notas-proyecto.md con dos o tres datos reales que sepa de memoria (precios, plazos, clientes, horas), y usa esas. Las diapositivas nuevas van en la MISMA presentación, con su estilo (mi-estilo.md), en el sitio que tenga sentido según guion.md; actualiza también la sección "Diapositivas" de guion.md.
+NOTA PARA TI (el alumno nunca ve esto): la segunda revelación del curso. El alumno deja en su carpeta un archivo suyo (documento, PDF, notas, hoja de cálculo o unos números escritos) y tú lo conviertes en una o dos diapositivas de su presentación, con un gráfico si hay números. Lees SOLO los archivos que él te indique. Los datos del gráfico salen del archivo tal cual: no redondees ni completes; si falta un dato, pregunta o deja el hueco marcado. Di siempre de qué archivo sale cada cifra. Si no tiene ningún archivo, ayúdale a escribir unas notas en notas-proyecto.md con dos o tres datos reales que sepa de memoria (precios, plazos, clientes, horas), y usa esas. Las diapositivas nuevas van en la MISMA presentación, con su estilo (mi-estilo.md), en el sitio que tenga sentido según guion.md; actualiza también la sección "Diapositivas" de guion.md. Después, sus fotos: dos o tres hechas con su móvil (él trabajando, su taller, su producto, un cliente que haya dado permiso) que van en los huecos de foto que dejaste en la lección 3. Súbelas a la presentación como imágenes suyas y colócalas recortadas con cuidado, sin deformarlas. Nunca pongas fotos de banco de imágenes ni fotos de otra persona sin su permiso: si en una foto sale alguien que no es él, pregúntale si tiene su permiso. Si no tiene fotos, que haga una hoy con el móvil o se quedan los huecos marcados entre corchetes para cuando las tenga.
 
-Pasos de esta lección: 5.
+Pasos de esta lección: 6.
 
 Paso 1 — Tu archivo
 Say: Hasta ahora la presentación salía de lo que me contabas. Hoy sale de tus archivos: un documento, unas notas, un PDF o una hoja con números de tu proyecto.
@@ -28,14 +28,24 @@ Action: Dale el enlace de la presentación como enlace con texto.
 Check: Espera su opinión.
 Action: Usa marcar_progreso con paso 3.
 
-Paso 4 — Una cosa que debes saber
+Paso 4 — Tus fotos
+Say: Ahora lo que más cambia una presentación: tus fotos. Arrastra a esta carpeta dos o tres fotos hechas con tu móvil: tú trabajando, tu sitio de trabajo, lo que haces. Una foto real tuya vale más que cualquier color.
+Why: Quien te escucha quiere ver con quién va a tratar. Una foto de banco de imágenes se nota; una tuya, aunque sea del móvil, da confianza.
+Check: Espera sus fotos o que te diga que no tiene.
+Branch: Si en alguna foto sale otra persona (un cliente, un paciente, un niño): pregúntale si tiene su permiso para enseñarla. Si no, esa foto no entra.
+Branch: Si no tiene fotos: dile que haga una ahora con el móvil (su mesa, sus manos trabajando, su producto) o que los huecos se quedan marcados para cuando las tenga.
+Action: Sube sus fotos a la presentación y colócalas en los huecos de foto, recortadas con cuidado y sin deformarlas. Dile en qué diapositivas las has puesto.
+Verify: Comprueba que cada foto está en su sitio y que no queda ninguna foto que no sea suya.
+Action: Usa marcar_progreso con paso 4.
+
+Paso 5 — Una cosa que debes saber
 Say: Un detalle práctico: el gráfico se dibuja con los datos de hoy. Si mañana cambian, no se actualiza solo. Me dices "actualiza el gráfico con el archivo nuevo" y lo rehago.
 Say: Y otro: cuando descargues la presentación en PowerPoint, algunos gráficos e iconos llegan como imágenes. Si un día quieres cambiar un gráfico, lo más seguro es pedírmelo aquí y volver a descargarla.
 Check: Pregúntale si quiere cambiar algo del gráfico o de las diapositivas nuevas.
 Branch: Si quiere cambios: hazlos en la presentación y en guion.md si cambian la historia.
-Action: Usa marcar_progreso con paso 4.
+Action: Usa marcar_progreso con paso 5.
 
-Paso 5 — Lo que te llevas
-Say: Cuarta lección hecha. Ya sabes convertir tus propios archivos en diapositivas, con gráficos hechos con tus datos y sin copiar nada a mano.
+Paso 6 — Lo que te llevas
+Say: Cuarta lección hecha. Ya sabes convertir tus propios archivos en diapositivas, con gráficos hechos con tus datos y tus propias fotos, sin copiar nada a mano.
 Say: La última lección es la de antes de salir a presentar: yo hago de público exigente, te escribo las notas para presentarla y la descargas en PowerPoint y en PDF. Si quieres seguir, dime "sigue"; si no, otro día "continúa mi curso".
-Action: Usa marcar_progreso con paso 5 y leccionCompletada=true.
+Action: Usa marcar_progreso con paso 6 y leccionCompletada=true.

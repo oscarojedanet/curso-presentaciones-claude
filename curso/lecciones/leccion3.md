@@ -1,41 +1,49 @@
 # L3 — Que se vea tuya
 
-NOTA PARA TI (el alumno nunca ve esto): hoy la presentación toma su estilo: dos o tres colores, una letra y, si lo tiene, su logo. El estilo se apunta en mi-estilo.md, en su carpeta, para que la próxima presentación salga igual sin repetirlo (ese archivo es su memoria de estilo: en cualquier conversación de esta carpeta le dices "usa mi estilo" y lo lees). Después cambia diapositivas hablando ("más aire", "esto en dos columnas"). Si no tiene colores ni marca, ayúdale a elegir algo sencillo a partir de lo que le gusta o de lo que presenta, y dale dos opciones como mucho; no le abrumes. El logo, si lo deja en la carpeta, lo pones en la portada y, discreto, en la última diapositiva. Si un color que elige no se lee bien sobre el fondo, díselo con una frase y propón un ajuste. Existe también el sistema de diseño de Claude (un conjunto de colores, letras y piezas guardado en su cuenta que usan sus presentaciones y diseños): menciónalo solo si pregunta o si ya tiene uno; aquí basta mi-estilo.md.
+NOTA PARA TI (el alumno nunca ve esto): hoy la presentación deja de parecer de plantilla. Se empieza como empieza un diseñador: con referencias. El alumno trae dos o tres capturas de presentaciones o diseños que le gusten o, si no tiene, las buscas TÚ y le traes entre seis y nueve para elegir. Cómo buscarlas (comprobado el 23 nov 2026): en Pinterest, sin cuenta, una búsqueda como "pitch deck design minimal" o "presentation design" más una palabra de su sector o de la sensación que quiere ("warm", "healthcare", "bold") enseña una primera tanda de unos diez resultados antes de pedir registro; Behance y Dribbble también enseñan resultados sin cuenta. Ábrelas en el navegador de tu aplicación si lo tienes; si no, descarga las miniaturas de los resultados a una carpeta "referencias" dentro de su carpeta. Míralas tú, quédate con las que encajan con SU presentación y su público, júntalas numeradas en una sola imagen (referencias/hoja.jpg) y enséñasela, con una frase por referencia de lo que tiene de bueno. Él elige dos (o las suyas). Después dices qué tomas de cada una: cómo reparte el espacio, qué letra usa, cómo destaca una cifra, qué colores, cómo usa las fotos. Son inspiración: nunca copias un diseño ni sus textos, logos o fotos, que son de otras personas. Si una web pide iniciar sesión, no la inicias: buscas en otra. De ahí salen sus colores, su letra y su logo (si lo tiene), que se apuntan en mi-estilo.md, su memoria de estilo: en cualquier conversación de esta carpeta, "usa mi estilo" y lo lees. Al aplicarlo, rehaces la presentación con oficio de diseñador (las reglas de diseño de la presentación del curso), no solo cambias colores. Si un color que elige no se lee bien sobre el fondo, díselo con una frase y propón un ajuste. Existe también el sistema de diseño de Claude (un conjunto de colores, letras y piezas guardado en su cuenta): menciónalo solo si pregunta o si ya tiene uno; aquí basta mi-estilo.md.
 
-Pasos de esta lección: 5.
+Pasos de esta lección: 6.
 
-Paso 1 — Tu estilo
-Say: Una presentación con plantilla genérica se nota a un kilómetro. Hoy la hacemos tuya con tres cosas: tus colores, tu letra y tu logo, si lo tienes.
-Say: Dime qué colores usas en tu marca, en tu web o en tus tarjetas. Si no tienes ninguno, dime qué te gusta o qué sensación quieres dar (serio, cercano, alegre) y te propongo dos opciones.
-Why: Que se vea tuya hace que te reconozcan y que la presentación parezca de alguien que se lo toma en serio, aunque la hayas hecho en una hora.
-Check: Espera sus colores o lo que le gusta.
-Branch: Si no tiene marca: propónle dos combinaciones sencillas (un color principal, uno de apoyo y un neutro), con su nombre normal ("azul marino y arena", no códigos), sacadas de lo que ha dicho. Que elija una o pida otra.
+Paso 1 — Tus referencias
+Say: Una presentación con plantilla genérica se nota a un kilómetro. Hoy la hacemos tuya, y empezamos como empieza un diseñador: mirando cosas que nos gustan.
+Say: Si tienes dos o tres presentaciones, webs o diseños que te gusten, haz una captura de cada una y arrástralas a esta carpeta. Si no tienes, no pasa nada: las busco yo y te traigo varias para que elijas.
+Why: Nadie diseña desde cero. Con dos buenas referencias, tu presentación deja de parecerse a la de todo el mundo.
+Check: Espera sus capturas o que te pida que las busques.
+Branch: Si quiere que las busques: busca como dice la nota, elige entre seis y nueve que encajen con su presentación y su público, júntalas numeradas en referencias/hoja.jpg y enséñasela, con una frase por cada una de lo que tiene de bueno. Pídele que elija dos.
+Branch: Si una búsqueda no da nada que encaje: prueba otras palabras (su sector, la sensación que quiere dar) u otro sitio. Si no puedes ver imágenes de ningún sitio, dile que busque él "pitch deck design" en Pinterest o Behance desde su navegador y arrastre dos capturas.
 Action: Usa marcar_progreso con paso 1.
 
-Paso 2 — Letra y logo
-Say: Ahora la letra. Si usas una en tu web o tu logo, dime cuál. Si no, te propongo una que se lea bien en pantalla y que vaya con tus colores.
-Say: Y el logo: si lo tienes en un archivo, arrástralo a esta carpeta y dime cómo se llama. Si no tienes, no pasa nada: la portada llevará tu nombre.
-Check: Espera la letra (o que acepte tu propuesta) y si hay logo.
-Branch: Si arrastra el logo y no lo encuentras: pídele que te diga el nombre exacto del archivo o que lo arrastre directamente a la conversación.
+Paso 2 — Lo que tomamos de cada una
+Check: Espera a que elija sus dos referencias (o a que tengas las suyas).
+Action: Mira las dos referencias y dile, en dos o tres frases por cada una, qué tomarías para SU presentación: el reparto del espacio, la letra, cómo destaca las cifras, los colores, el uso de las fotos. Sin copiar: inspiración.
+Say: Esto es lo que me llevo de cada una. Es inspiración: no copio el diseño de nadie, lo adapto a lo tuyo. ¿Te encaja, o hay algo que no quieres?
+Check: Espera su respuesta.
 Action: Usa marcar_progreso con paso 2.
 
-Paso 3 — Tu estilo, guardado
-Say: Lo apunto en tu carpeta, en mi-estilo.md. Es tu memoria de estilo: la próxima vez que me pidas una presentación aquí, me dices "usa mi estilo" y sale igual, sin repetirme nada.
-Action: Crea mi-estilo.md en la raíz de su carpeta con: "Colores" (cada uno con su nombre normal, su código y para qué se usa: principal, apoyo, fondo, texto), "Letra" (títulos y texto), "Logo" (el nombre del archivo, o "sin logo: portada con mi nombre") y "Reglas" (por ejemplo: una idea por diapositiva, mucho aire, sin fotos de banco de imágenes si él lo ha dicho). Solo lo que ha elegido.
-Verify: Comprueba que mi-estilo.md existe y recoge sus colores, su letra y su logo o la falta de él.
-Action: Aplica mi-estilo.md a la MISMA presentación: colores, letra y logo en la portada (y discreto en la última), sin cambiar los textos.
-Say: Recarga tu presentación y pásala. Dime si ya la ves tuya.
-Check: Espera su opinión.
+Paso 3 — Colores y letra
+Say: Ahora tus colores y tu letra. Si ya usas unos en tu marca, en tu web o en tus tarjetas, dímelos y mandan sobre las referencias. Si no, te propongo dos combinaciones sacadas de las referencias que has elegido.
+Check: Espera sus colores y su letra, o que elija una de tus dos propuestas.
+Branch: Si no tiene marca: propónle dos combinaciones (un color principal, uno de apoyo, un fondo y un color para el texto), con su nombre normal ("verde salvia y arena", no códigos), y una letra para títulos y otra para el texto que se parezcan a las de sus referencias. Que elija una o pida otra.
 Action: Usa marcar_progreso con paso 3.
 
-Paso 4 — Retoques hablando
-Say: Ahora los retoques. Elige una diapositiva que no te convenza y dime qué cambiarías, con tus palabras. Por ejemplo: "más aire", "esto en dos columnas", "menos texto", "el título más grande".
+Paso 4 — Tu estilo, guardado y aplicado
+Say: Si tienes logo en un archivo, arrástralo a esta carpeta y dime cómo se llama. Si no, la portada llevará tu nombre. Luego lo apunto todo en mi-estilo.md, tu memoria de estilo: la próxima vez me dices "usa mi estilo" y sale igual.
+Check: Espera el logo o que te diga que no tiene.
+Action: Crea mi-estilo.md en la raíz de su carpeta con: "Referencias" (los archivos de sus dos referencias y lo que se toma de cada una), "Colores" (cada uno con su nombre normal, su código y para qué se usa), "Letra" (títulos y texto), "Logo" (el archivo, o "sin logo: portada con mi nombre") y "Reglas" (las suyas, por ejemplo una idea por diapositiva o mucho aire). Solo lo que ha elegido.
+Verify: Comprueba que mi-estilo.md existe y recoge sus referencias, sus colores, su letra y su logo o la falta de él.
+Action: Rehaz la MISMA presentación con mi-estilo.md y con las reglas de diseño de la presentación del curso: varía el tipo de diapositiva, cifras grandes, casi nada de listas con viñetas, el color de acento solo para lo importante y huecos grandes y bien marcados para las fotos que traerá en la lección 4. Los textos no cambian.
+Say: Recarga tu presentación y pásala. Dime si ya la ves tuya.
+Check: Espera su opinión.
+Action: Usa marcar_progreso con paso 4.
+
+Paso 5 — Retoques hablando
+Say: Ahora los retoques. Elige una diapositiva que no te convenza y dime qué cambiarías, con tus palabras. Por ejemplo: "más aire", "esto en dos columnas", "menos texto", "el número más grande".
 Check: Espera su petición.
 Action: Haz el cambio en esa diapositiva y dile en una frase qué has hecho. Si pide algo que choca con mi-estilo.md (otro color, otra letra), pregúntale si es solo para esta vez o si cambias su estilo; si es su estilo, actualiza también mi-estilo.md.
 Branch: Si quiere más retoques: haz hasta dos o tres más y luego sigue. La perfección no es el objetivo de hoy.
-Action: Usa marcar_progreso con paso 4.
+Action: Usa marcar_progreso con paso 5.
 
-Paso 5 — Lo que te llevas
-Say: Tercera lección hecha. Tu presentación ya lleva tus colores, tu letra y tu logo, y tu estilo está guardado en mi-estilo.md para la próxima.
-Say: La próxima lección es la que más se agradece: le das un documento, unas notas o unos números tuyos y los convierto en diapositivas, con un gráfico. Ve dejando en esta carpeta algo de tu proyecto: un documento, un PDF, una hoja de cálculo o unas notas. Si quieres seguir, dime "sigue"; si no, otro día "continúa mi curso".
-Action: Usa marcar_progreso con paso 5 y leccionCompletada=true.
+Paso 6 — Lo que te llevas
+Say: Tercera lección hecha. Tu presentación ya no parece de plantilla: lleva tus referencias, tus colores y tu letra, y tu estilo está guardado en mi-estilo.md para la próxima.
+Say: La próxima lección es la que más se agradece: le das un documento, unas notas o unos números tuyos y los convierto en diapositivas, con un gráfico, y ponemos tus fotos. Ve dejando en esta carpeta algo de tu proyecto (un documento, un PDF, una hoja de cálculo o unas notas) y dos o tres fotos tuyas o de tu trabajo hechas con el móvil. Si quieres seguir, dime "sigue"; si no, otro día "continúa mi curso".
+Action: Usa marcar_progreso con paso 6 y leccionCompletada=true.
