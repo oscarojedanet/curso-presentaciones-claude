@@ -11,17 +11,18 @@ Lo hace [Oscar Ojeda](https://oscarojeda.net). Página del curso:
 
 ## Lo que vas a hacer
 
-Una hora, a tu ritmo. Todo gira sobre una presentación tuya; si no tienes ninguna, el curso te
+Una hora y cuarto, a tu ritmo. Todo gira sobre una presentación tuya; si no tienes ninguna, el curso te
 ayuda a elegir una.
 
 1. **Tu primera presentación en diez minutos.** Le cuentas a Claude tu proyecto y te hace un
    primer borrador entero. Terminas con: tu primer borrador, hecho por otro.
 2. **Primero la historia.** Claude te entrevista y escribe el guion. Terminas con: el guion de tu
    presentación y una versión que se entiende a la primera.
-3. **Que se vea tuya.** Tus colores, tu letra y tu logo. Terminas con: tu presentación con tu
-   estilo, guardado para la próxima.
+3. **Que se vea tuya.** Traes dos diseños que te gustan, o Claude te busca varios para que elijas;
+   de ahí salen tus colores, tu letra y tu logo. Terminas con: tu presentación con tu estilo,
+   guardado para la próxima.
 4. **Desde tus archivos.** Un documento, unas notas o unos números se convierten en diapositivas y
-   un gráfico. Terminas con: diapositivas hechas con tus propios datos.
+   un gráfico, y pones tus fotos. Terminas con: diapositivas hechas con tus propios datos y tus fotos.
 5. **Revisar, ensayar y descargar.** Claude hace de público exigente, te escribe las notas y la
    descargas. Terminas con: tu presentación en PowerPoint y PDF, y tus notas.
 
@@ -31,7 +32,7 @@ ayuda a elegir una.
   20 euros al mes). El curso es gratis y se hace en su pestaña Code, que necesita el plan Pro.
   Claude también hace presentaciones en el chat normal, incluso gratis; aquí usamos la pestaña Code
   porque trabaja con tus archivos y guarda tu estilo para la próxima.
-- Una hora, seguida o repartida. El curso recuerda por dónde ibas.
+- Una hora y cuarto, seguida o repartida. El curso recuerda por dónde ibas.
 - Algo que presentar, aunque sea una idea vaga.
 
 ## Cómo empezar
