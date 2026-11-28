@@ -33,6 +33,7 @@ Say: Ahora lo que más cambia una presentación: tus fotos. Arrastra a esta carp
 Why: Quien te escucha quiere ver con quién va a tratar. Una foto de banco de imágenes se nota; una tuya, aunque sea del móvil, da confianza.
 Check: Espera sus fotos o que te diga que no tiene.
 Branch: Si en alguna foto sale otra persona (un cliente, un paciente, un niño): pregúntale si tiene su permiso para enseñarla. Si no, esa foto no entra.
+Branch: Si una foto llega en un formato que la presentación no acepta (las de iPhone suelen ser .heic): pídele que te la pase en JPG; en el iPhone, Ajustes, Cámara, Formatos, "Más compatible", o mandándosela a sí mismo por correo.
 Branch: Si no tiene fotos: dile que haga una ahora con el móvil (su mesa, sus manos trabajando, su producto) o que los huecos se quedan marcados para cuando las tenga.
 Action: Sube sus fotos a la presentación y colócalas en los huecos de foto, recortadas con cuidado y sin deformarlas. Dile en qué diapositivas las has puesto.
 Verify: Comprueba que cada foto está en su sitio y que no queda ninguna foto que no sea suya.
